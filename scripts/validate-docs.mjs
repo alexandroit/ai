@@ -66,8 +66,8 @@ if (existsSync(tutorialPath)) {
       failed = true;
     }
   }
-  if (!text.includes('"vite": "^8.3.5"')) {
-    console.error("full-stack tutorial does not use Vite 8.3.5.");
+  if (!text.includes('"vite": "^8.3.7"')) {
+    console.error("full-stack tutorial does not use Vite 8.3.7.");
     failed = true;
   }
 }

@@ -139,7 +139,7 @@ stackline-ai-starter/
     "@stackline/ai-ui": "^0.0.8"
   },
   "devDependencies": {
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   }
 }
 ```
