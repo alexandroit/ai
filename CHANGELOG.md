@@ -2,6 +2,15 @@
 
 All notable changes to the Stackline AI package family are documented here.
 
+## 2026-12-23
+
+- `@stackline/ai-rag-postgres` 0.0.8: `pg` and `@types/pg` resolve to the December security releases `@stackline/pg` 1.0.7 and `@stackline/types-pg` 1.0.5 (previously 1.0.0).
+- `@stackline/ai-ui` 0.0.9: `@stackline/multiselect` 1.1.8 (previously 1.1.3).
+- `@stackline/ai`, `@stackline/ai-server`, `@stackline/ai-ollama` and `@stackline/ai-memory-sqlite` 0.0.7, and the unscoped `ai-memory-sqlite`, `ai-ollama` and `ai-rag-postgres` 0.0.5 entry points, move with them; their code is unchanged.
+- Development and example dependencies moved to fixed releases; none of them ship in the packages: `vite` 8.3.8 (CVE-2026-112942, CVE-2026-112943, CVE-2026-112944, CVE-2026-112945, CVE-2026-112946, CVE-2026-112947, CVE-2026-140097), `@vitest/mocker` 4.1.12 (CVE-2026-112949, CVE-2026-112950), `body-parser` 2.4.0 (CVE-2026-111181), `proxy-addr` 2.0.8 (CVE-2026-90711), `qs` 6.17.1 (CVE-2026-110816), `source-map-js` 1.2.2 (CVE-2026-93749).
+- CI and release builds run on the Node.js 24.24.0 and 22.24.0 security releases.
+- `pnpm audit` of the workspace reports 0 vulnerabilities (previously 13).
+
 ## 2026-09-28
 
 - Updates only the Express example's qs lock resolution from 6.15.2 to 6.16.0, fixing GHSA-x5fp-wj9c-mxmx and GHSA-4mjr-xmp4-gh2g; qs is not shipped in the library packages.

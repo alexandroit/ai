@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/ai/)** | **[npm](https://www.npmjs.com/package/@stackline/ai-server)** | **[Issues](https://github.com/alexandroit/ai/issues)** | **[Repository](https://github.com/alexandroit/ai)**
 
-**Current package version:** `0.0.6`
+**Current package version:** `0.0.7`
 
 ---
+
+## What's new in 0.0.7
+
+Security maintenance release, published with the rest of the Stackline AI family on 2026-12-23. The public API is unchanged.
+
+- Requires `@stackline/ai` 0.0.7. The package code is unchanged.
+- Development and example dependencies moved to fixed releases; none of them ship in the package: `vite` 8.3.8 (CVE-2026-112942, CVE-2026-112943, CVE-2026-112944, CVE-2026-112945, CVE-2026-112946, CVE-2026-112947, CVE-2026-140097), `@vitest/mocker` 4.1.12 (CVE-2026-112949, CVE-2026-112950), `body-parser` 2.4.0 (CVE-2026-111181), `proxy-addr` 2.0.8 (CVE-2026-90711), `qs` 6.17.1 (CVE-2026-110816), `source-map-js` 1.2.2 (CVE-2026-93749).
+- CI and release builds run on the Node.js 24.24.0 and 22.24.0 security releases.
+- `pnpm audit` of the workspace reports 0 vulnerabilities (previously 13).
 
 ## Why this package?
 
@@ -42,7 +51,7 @@ manifest, model listing, and chat.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/ai-server@0.0.6` |
+| Package | `@stackline/ai-server@0.0.7` |
 | Supported Node.js | `>=18.17.0` |
 | Module entry | `dist/index.js` (ES modules) |
 | Types | `dist/index.d.ts` |

@@ -4,15 +4,15 @@
 
 | Package | Version |
 | --- | --- |
-| `@stackline/ai` | `0.0.4` |
-| `@stackline/ai-server` | `0.0.4` |
-| `@stackline/ai-ollama` | `0.0.4` |
-| `@stackline/ai-memory-sqlite` | `0.0.4` |
-| `@stackline/ai-rag-postgres` | `0.0.5` |
-| `@stackline/ai-ui` | `0.0.6` |
-| `ai-memory-sqlite` | `0.0.2` |
-| `ai-ollama` | `0.0.2` |
-| `ai-rag-postgres` | `0.0.2` |
+| `@stackline/ai` | `0.0.7` |
+| `@stackline/ai-server` | `0.0.7` |
+| `@stackline/ai-ollama` | `0.0.7` |
+| `@stackline/ai-memory-sqlite` | `0.0.7` |
+| `@stackline/ai-rag-postgres` | `0.0.8` |
+| `@stackline/ai-ui` | `0.0.9` |
+| `ai-memory-sqlite` | `0.0.5` |
+| `ai-ollama` | `0.0.5` |
+| `ai-rag-postgres` | `0.0.5` |
 
 
 Stackline AI is a provider-neutral TypeScript SDK family for building AI
@@ -42,13 +42,13 @@ adapters, memory, and RAG.
 ## Quick Install
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9
 ```
 
 For memory and RAG:
 
 ```bash
-npm install @stackline/ai-memory-sqlite@0.0.4 @stackline/ai-rag-postgres@0.0.5
+npm install @stackline/ai-memory-sqlite@0.0.7 @stackline/ai-rag-postgres@0.0.8
 ```
 
 ## Important Runtime Path

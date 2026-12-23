@@ -4,15 +4,15 @@
 
 | Package | Version |
 | --- | --- |
-| `@stackline/ai` | `0.0.4` |
-| `@stackline/ai-server` | `0.0.4` |
-| `@stackline/ai-ollama` | `0.0.4` |
-| `@stackline/ai-memory-sqlite` | `0.0.4` |
-| `@stackline/ai-rag-postgres` | `0.0.5` |
-| `@stackline/ai-ui` | `0.0.6` |
-| `ai-memory-sqlite` | `0.0.2` |
-| `ai-ollama` | `0.0.2` |
-| `ai-rag-postgres` | `0.0.2` |
+| `@stackline/ai` | `0.0.7` |
+| `@stackline/ai-server` | `0.0.7` |
+| `@stackline/ai-ollama` | `0.0.7` |
+| `@stackline/ai-memory-sqlite` | `0.0.7` |
+| `@stackline/ai-rag-postgres` | `0.0.8` |
+| `@stackline/ai-ui` | `0.0.9` |
+| `ai-memory-sqlite` | `0.0.5` |
+| `ai-ollama` | `0.0.5` |
+| `ai-rag-postgres` | `0.0.5` |
 
 
 ## `@stackline/ai`
@@ -22,7 +22,7 @@ Core contracts and orchestration.
 Install:
 
 ```bash
-npm install @stackline/ai@0.0.4
+npm install @stackline/ai@0.0.7
 ```
 
 Public imports:
@@ -42,7 +42,7 @@ Fetch-compatible HTTP handler.
 Install with Ollama:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7
 ```
 
 ```js
@@ -59,7 +59,7 @@ Ollama provider adapter.
 Install:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-ollama@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-ollama@0.0.7
 ```
 
 ```js
@@ -82,7 +82,7 @@ SQLite/sql.js memory store.
 Install:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-memory-sqlite@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-memory-sqlite@0.0.7
 ```
 
 ```js
@@ -104,7 +104,7 @@ Read-only PostgreSQL retriever.
 Install:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-rag-postgres@0.0.5
+npm install @stackline/ai@0.0.7 @stackline/ai-rag-postgres@0.0.8
 ```
 
 ```js
@@ -129,13 +129,13 @@ Framework-neutral web component.
 Install only when a backend already exists:
 
 ```bash
-npm install @stackline/ai-ui@0.0.6
+npm install @stackline/ai-ui@0.0.9
 ```
 
 Install for a new UI app with Ollama:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9
 npm install -D vite
 ```
 

@@ -1,6 +1,6 @@
 {
   "name": "ai-ollama",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Unscoped convenience entry point for the Stackline AI Ollama provider.",
   "license": "MIT",
   "type": "module",

@@ -4,20 +4,20 @@
 
 | Package | Version |
 | --- | --- |
-| `@stackline/ai` | `0.0.4` |
-| `@stackline/ai-server` | `0.0.4` |
-| `@stackline/ai-ollama` | `0.0.4` |
-| `@stackline/ai-memory-sqlite` | `0.0.4` |
-| `@stackline/ai-rag-postgres` | `0.0.5` |
-| `@stackline/ai-ui` | `0.0.6` |
-| `ai-memory-sqlite` | `0.0.2` |
-| `ai-ollama` | `0.0.2` |
-| `ai-rag-postgres` | `0.0.2` |
+| `@stackline/ai` | `0.0.7` |
+| `@stackline/ai-server` | `0.0.7` |
+| `@stackline/ai-ollama` | `0.0.7` |
+| `@stackline/ai-memory-sqlite` | `0.0.7` |
+| `@stackline/ai-rag-postgres` | `0.0.8` |
+| `@stackline/ai-ui` | `0.0.9` |
+| `ai-memory-sqlite` | `0.0.5` |
+| `ai-ollama` | `0.0.5` |
+| `ai-rag-postgres` | `0.0.5` |
 
 
 Stackline AI is a provider-neutral AI application foundation.
 
-Package versions: core `0.0.4`, PostgreSQL RAG `0.0.5`, UI `0.0.6`.
+Package versions: core `0.0.7`, PostgreSQL RAG `0.0.8`, UI `0.0.9`.
 
 It separates:
 
@@ -74,26 +74,26 @@ http://localhost:4622/
 Core only:
 
 ```bash
-npm install @stackline/ai@0.0.4
+npm install @stackline/ai@0.0.7
 ```
 
 Backend API with Ollama:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7
 ```
 
 Full UI with Ollama:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9
 npm install -D vite
 ```
 
 Complete stack:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6 @stackline/ai-memory-sqlite@0.0.4 @stackline/ai-rag-postgres@0.0.5
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9 @stackline/ai-memory-sqlite@0.0.7 @stackline/ai-rag-postgres@0.0.8
 npm install -D vite
 ```
 

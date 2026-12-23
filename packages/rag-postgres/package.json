@@ -1,6 +1,6 @@
 {
   "name": "@stackline/ai-rag-postgres",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "PostgreSQL read-only RAG retriever for Stackline AI.",
   "license": "MIT",
   "author": "Stackline",
@@ -42,8 +42,8 @@
   },
   "dependencies": {
     "@stackline/ai": "workspace:*",
-    "@types/pg": "npm:@stackline/types-pg@1.0.0",
-    "pg": "npm:@stackline/pg@1.0.0"
+    "@types/pg": "npm:@stackline/types-pg@1.0.5",
+    "pg": "npm:@stackline/pg@1.0.7"
   },
   "publishConfig": {
     "access": "public"

@@ -10,22 +10,22 @@
 
 **[Documentation](https://alexandro.net/docs/ai/)** | **[npm](https://www.npmjs.com/package/@stackline/ai)** | **[Issues](https://github.com/alexandroit/ai/issues)** | **[Repository](https://github.com/alexandroit/ai)**
 
-**Current package version:** `0.0.6`
+**Current package version:** `0.0.7`
 
 
 ## Published packages
 
 | Package | Version | Documentation |
 | --- | --- | --- |
-| [@stackline/ai](https://www.npmjs.com/package/@stackline/ai) | `0.0.6` | [Docs](https://alexandro.net/docs/ai/) |
-| [@stackline/ai-memory-sqlite](https://www.npmjs.com/package/@stackline/ai-memory-sqlite) | `0.0.6` | [Docs](https://alexandro.net/docs/ai/) |
-| [@stackline/ai-ollama](https://www.npmjs.com/package/@stackline/ai-ollama) | `0.0.6` | [Docs](https://alexandro.net/docs/ai/) |
-| [@stackline/ai-rag-postgres](https://www.npmjs.com/package/@stackline/ai-rag-postgres) | `0.0.7` | [Docs](https://alexandro.net/docs/ai/) |
-| [@stackline/ai-server](https://www.npmjs.com/package/@stackline/ai-server) | `0.0.6` | [Docs](https://alexandro.net/docs/ai/) |
-| [@stackline/ai-ui](https://www.npmjs.com/package/@stackline/ai-ui) | `0.0.8` | [Docs](https://alexandro.net/docs/ai/) |
-| [ai-memory-sqlite](https://www.npmjs.com/package/ai-memory-sqlite) | `0.0.4` | [Docs](https://alexandro.net/docs/ai/) |
-| [ai-ollama](https://www.npmjs.com/package/ai-ollama) | `0.0.4` | [Docs](https://alexandro.net/docs/ai/) |
-| [ai-rag-postgres](https://www.npmjs.com/package/ai-rag-postgres) | `0.0.4` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai](https://www.npmjs.com/package/@stackline/ai) | `0.0.7` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai-memory-sqlite](https://www.npmjs.com/package/@stackline/ai-memory-sqlite) | `0.0.7` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai-ollama](https://www.npmjs.com/package/@stackline/ai-ollama) | `0.0.7` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai-rag-postgres](https://www.npmjs.com/package/@stackline/ai-rag-postgres) | `0.0.8` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai-server](https://www.npmjs.com/package/@stackline/ai-server) | `0.0.7` | [Docs](https://alexandro.net/docs/ai/) |
+| [@stackline/ai-ui](https://www.npmjs.com/package/@stackline/ai-ui) | `0.0.9` | [Docs](https://alexandro.net/docs/ai/) |
+| [ai-memory-sqlite](https://www.npmjs.com/package/ai-memory-sqlite) | `0.0.5` | [Docs](https://alexandro.net/docs/ai/) |
+| [ai-ollama](https://www.npmjs.com/package/ai-ollama) | `0.0.5` | [Docs](https://alexandro.net/docs/ai/) |
+| [ai-rag-postgres](https://www.npmjs.com/package/ai-rag-postgres) | `0.0.5` | [Docs](https://alexandro.net/docs/ai/) |
 
 
 > Provider-neutral JavaScript/TypeScript SDK packages for AI applications, with a browser Studio web component, Fetch-compatible backend routes, Ollama provider support, optional SQLite memory, PostgreSQL RAG, and a backend-first security boundary.
@@ -39,11 +39,24 @@
 
 **[Documentation & Live Demos](https://alexandro.net/docs/ai/)** | **[npm](https://www.npmjs.com/package/@stackline/ai)** | **[Issues](https://github.com/alexandroit/ai/issues)** | **[Repository](https://github.com/alexandroit/ai)** | **[Community Discussions](https://www.reddit.com/r/Stackline/)**
 
-**Package versions:** core `0.0.6`, PostgreSQL RAG `0.0.7`, UI `0.0.8`
+**Package versions:** core `0.0.7`, PostgreSQL RAG `0.0.8`, UI `0.0.9`
 
 ---
 
 > **Credits:** Stackline AI package architecture, publishing, and documentation by [Alexandro Paixao Marques](https://github.com/alexandroit).
+
+---
+
+## What's new (2026-12-23)
+
+Security maintenance release of all nine packages. Public APIs are unchanged.
+
+- `@stackline/ai-rag-postgres` 0.0.8: `pg` and `@types/pg` resolve to the December security releases `@stackline/pg` 1.0.7 and `@stackline/types-pg` 1.0.5 (previously 1.0.0).
+- `@stackline/ai-ui` 0.0.9: `@stackline/multiselect` 1.1.8 (previously 1.1.3).
+- `@stackline/ai`, `@stackline/ai-server`, `@stackline/ai-ollama` and `@stackline/ai-memory-sqlite` 0.0.7, and the unscoped `ai-memory-sqlite`, `ai-ollama` and `ai-rag-postgres` 0.0.5 entry points, move with them; their code is unchanged.
+- Development and example dependencies moved to fixed releases; none of them ship in the packages: `vite` 8.3.8 (CVE-2026-112942, CVE-2026-112943, CVE-2026-112944, CVE-2026-112945, CVE-2026-112946, CVE-2026-112947, CVE-2026-140097), `@vitest/mocker` 4.1.12 (CVE-2026-112949, CVE-2026-112950), `body-parser` 2.4.0 (CVE-2026-111181), `proxy-addr` 2.0.8 (CVE-2026-90711), `qs` 6.17.1 (CVE-2026-110816), `source-map-js` 1.2.2 (CVE-2026-93749).
+- CI and release builds run on the Node.js 24.24.0 and 22.24.0 security releases.
+- `pnpm audit` of the workspace reports 0 vulnerabilities (previously 13).
 
 ---
 
@@ -119,15 +132,15 @@ backend.
 
 | Package | Version | Responsibility | Runtime |
 |---|---|---|---|
-| [@stackline/ai](packages/ai/README.md) | `0.0.6` | Provider-neutral Stackline AI contracts, server core, RAG, memory, and adapter interfaces | backend/shared |
-| [@stackline/ai-server](packages/server/README.md) | `0.0.6` | Fetch-compatible HTTP backend handler for Stackline AI | backend |
-| [@stackline/ai-ollama](packages/provider-ollama/README.md) | `0.0.6` | Ollama provider adapter for Stackline AI | backend |
-| [@stackline/ai-memory-sqlite](packages/memory-sqlite/README.md) | `0.0.6` | SQLite conversation memory store for Stackline AI development and tests | backend |
-| [@stackline/ai-rag-postgres](packages/rag-postgres/README.md) | `0.0.7` | PostgreSQL read-only RAG retriever for Stackline AI | backend |
-| [@stackline/ai-ui](packages/ui/README.md) | `0.0.8` | Framework-neutral Stackline AI Studio web component | browser |
-| [ai-memory-sqlite](packages/alias-memory-sqlite/README.md) | `0.0.4` | Unscoped convenience entry point for Stackline AI SQLite conversation memory | backend |
-| [ai-ollama](packages/alias-ollama/README.md) | `0.0.4` | Unscoped convenience entry point for the Stackline AI Ollama provider | backend |
-| [ai-rag-postgres](packages/alias-rag-postgres/README.md) | `0.0.4` | Unscoped convenience entry point for the Stackline AI PostgreSQL RAG retriever | backend |
+| [@stackline/ai](packages/ai/README.md) | `0.0.7` | Provider-neutral Stackline AI contracts, server core, RAG, memory, and adapter interfaces | backend/shared |
+| [@stackline/ai-server](packages/server/README.md) | `0.0.7` | Fetch-compatible HTTP backend handler for Stackline AI | backend |
+| [@stackline/ai-ollama](packages/provider-ollama/README.md) | `0.0.7` | Ollama provider adapter for Stackline AI | backend |
+| [@stackline/ai-memory-sqlite](packages/memory-sqlite/README.md) | `0.0.7` | SQLite conversation memory store for Stackline AI development and tests | backend |
+| [@stackline/ai-rag-postgres](packages/rag-postgres/README.md) | `0.0.8` | PostgreSQL read-only RAG retriever for Stackline AI | backend |
+| [@stackline/ai-ui](packages/ui/README.md) | `0.0.9` | Framework-neutral Stackline AI Studio web component | browser |
+| [ai-memory-sqlite](packages/alias-memory-sqlite/README.md) | `0.0.5` | Unscoped convenience entry point for Stackline AI SQLite conversation memory | backend |
+| [ai-ollama](packages/alias-ollama/README.md) | `0.0.5` | Unscoped convenience entry point for the Stackline AI Ollama provider | backend |
+| [ai-rag-postgres](packages/alias-rag-postgres/README.md) | `0.0.5` | Unscoped convenience entry point for the Stackline AI PostgreSQL RAG retriever | backend |
 
 ## Install By Scenario
 

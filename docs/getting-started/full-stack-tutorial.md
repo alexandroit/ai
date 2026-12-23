@@ -46,47 +46,47 @@ npm pkg set type=module
 If you want only the core contracts:
 
 ```bash
-npm install @stackline/ai@0.0.4
+npm install @stackline/ai@0.0.7
 ```
 
 If you want backend code that calls Ollama directly:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-ollama@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-ollama@0.0.7
 ```
 
 If you want backend HTTP routes:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7
 ```
 
 If you want the browser Studio UI to work with Ollama, install the full UI
 stack:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9
 npm install -D vite
 ```
 
 If you also want SQLite memory:
 
 ```bash
-npm install @stackline/ai-memory-sqlite@0.0.4
+npm install @stackline/ai-memory-sqlite@0.0.7
 mkdir -p data
 ```
 
 If you also want PostgreSQL RAG:
 
 ```bash
-npm install @stackline/ai-rag-postgres@0.0.5
+npm install @stackline/ai-rag-postgres@0.0.8
 mkdir -p sql
 ```
 
 This full tutorial uses the complete stack:
 
 ```bash
-npm install @stackline/ai@0.0.4 @stackline/ai-server@0.0.4 @stackline/ai-ollama@0.0.4 @stackline/ai-ui@0.0.6 @stackline/ai-memory-sqlite@0.0.4 @stackline/ai-rag-postgres@0.0.5
+npm install @stackline/ai@0.0.7 @stackline/ai-server@0.0.7 @stackline/ai-ollama@0.0.7 @stackline/ai-ui@0.0.9 @stackline/ai-memory-sqlite@0.0.7 @stackline/ai-rag-postgres@0.0.8
 npm install -D vite
 mkdir -p data sql src
 ```
@@ -131,12 +131,12 @@ stackline-ai-starter/
     "test": "node smoke.mjs"
   },
   "dependencies": {
-    "@stackline/ai": "^0.0.6",
-    "@stackline/ai-memory-sqlite": "^0.0.6",
-    "@stackline/ai-ollama": "^0.0.6",
-    "@stackline/ai-rag-postgres": "^0.0.7",
-    "@stackline/ai-server": "^0.0.6",
-    "@stackline/ai-ui": "^0.0.8"
+    "@stackline/ai": "^0.0.7",
+    "@stackline/ai-memory-sqlite": "^0.0.7",
+    "@stackline/ai-ollama": "^0.0.7",
+    "@stackline/ai-rag-postgres": "^0.0.8",
+    "@stackline/ai-server": "^0.0.7",
+    "@stackline/ai-ui": "^0.0.9"
   },
   "devDependencies": {
     "vite": "^8.3.7"

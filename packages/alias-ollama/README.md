@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/ai/)** | **[npm](https://www.npmjs.com/package/ai-ollama)** | **[Issues](https://github.com/alexandroit/ai/issues)** | **[Repository](https://github.com/alexandroit/ai)**
 
-**Current package version:** `0.0.4`
+**Current package version:** `0.0.5`
 
 ---
+
+## What's new in 0.0.5
+
+Security maintenance release, published with the rest of the Stackline AI family on 2026-12-23. The public API is unchanged.
+
+- Re-exports `@stackline/ai-ollama` 0.0.7.
+- Development and example dependencies moved to fixed releases; none of them ship in the package: `vite` 8.3.8 (CVE-2026-112942, CVE-2026-112943, CVE-2026-112944, CVE-2026-112945, CVE-2026-112946, CVE-2026-112947, CVE-2026-140097), `@vitest/mocker` 4.1.12 (CVE-2026-112949, CVE-2026-112950), `body-parser` 2.4.0 (CVE-2026-111181), `proxy-addr` 2.0.8 (CVE-2026-90711), `qs` 6.17.1 (CVE-2026-110816), `source-map-js` 1.2.2 (CVE-2026-93749).
+- CI and release builds run on the Node.js 24.24.0 and 22.24.0 security releases.
+- `pnpm audit` of the workspace reports 0 vulnerabilities (previously 13).
 
 ## Why this package?
 
@@ -22,11 +31,11 @@ Unscoped convenience entry point for `@stackline/ai-ollama`. It re-exports the c
 
 | Item | Value |
 | --- | --- |
-| Package | `ai-ollama@0.0.4` |
+| Package | `ai-ollama@0.0.5` |
 | Supported Node.js | `>=18.17.0` |
 | Module entry | `index.js` (ES modules) |
 | Types | `index.d.ts` |
-| Canonical dependency | `@stackline/ai-ollama@0.0.4` |
+| Canonical dependency | `@stackline/ai-ollama@0.0.7` |
 
 The canonical adapter's backend requirements, options, and limitations also apply to this entry point.
 
