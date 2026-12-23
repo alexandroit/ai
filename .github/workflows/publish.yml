@@ -90,10 +90,9 @@ jobs:
           name: npm-release
           path: release-artifacts/
           if-no-files-found: error
+      # npm trusted publishing (OIDC): no stored token
       - name: Publish packages with provenance
         shell: bash
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.STACKLINE_NPM_PUBLISH_TOKEN }}
         run: |
           set -euo pipefail
           node --input-type=module -e 'import { releasePackages, archiveName } from "./scripts/release-packages.mjs"; for (const { manifest } of releasePackages(process.cwd())) console.log("release-artifacts/" + archiveName(manifest));' > "$RUNNER_TEMP/publish-order.txt"
